@@ -165,7 +165,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | 1 | Hugo | Makes the site from `sites/<site>/`. |
 | 2 | `normalize_charset` | Changes all pages to UTF-8. |
 | 3 | `versions` | Shows the latest capture on each page. Adds the PAGE HISTORY bar and the `/history/` pages. Makes redirect pages for the other addresses of a page (for example `default.asp`). |
-| 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
+| 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site and links to FTP files (`ftp://`) to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
 | 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
 | 5 | `sitemap` | Makes `sitemap.xml` and `robots.txt`. |
 | 6 | `seo` | Adds the description, canonical address, Open Graph, Twitter, hreflang and JSON-LD tags. |
@@ -357,9 +357,9 @@ Some sites had a sister site from the same agency, with the same paths, for exam
 - In `manifest.json`, each sister file has `"substitute": true`, its real address (`original`) and the address that the page used (`substitute_for`).
 - The tool writes the list of sister files in a block of `MISSING.md`. Thus, nobody thinks that they are captures of our hosts.
 
-### Downloads on another host
+### Files on another host
 
-Old download pages often link to files on a different host, for example `download.microsoft.com`. To keep these files and to link them to their captures:
+Old download pages often link to files on a different host, for example `download.microsoft.com`. Some pages also show an image from a different host, for example a logo in the footer. When that host is not available, the browser waits for the image. To keep these files and to link them to their captures:
 
 1. Find the files and get their CDX rows. The rows go to `sites/<site>/cdx/external.cdx`:
 
@@ -373,7 +373,7 @@ Old download pages often link to files on a different host, for example `downloa
    bash kit/wsk.sh download <site> --external
    ```
 
-3. Put the host in `[localize] wayback_hosts` in `site.toml`. The build then changes each link to a file with a capture into a link to that capture. A link to a file with no capture does not change. Write these files in `MISSING.md`.
+3. Put the host in `[localize] wayback_hosts` in `site.toml`. The build then changes each link to a file, and each image address, with a capture into a link to that capture. It uses the latest capture at or before the time of the page, else the first capture after it. A link to a file with no capture does not change. Write these files in `MISSING.md`.
 
 ## Cross-links
 
