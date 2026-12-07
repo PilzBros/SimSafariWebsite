@@ -1,10 +1,10 @@
 # SimSafari Website Archive
 
-This repo has an unofficial recreation of the Maxis SimSafari pages from 1998 to 2000. We rebuilt the pages from Internet Archive (Wayback Machine) captures.
+This repo has an unofficial recreation of the Maxis SimSafari pages from 1997 to 2000. We rebuilt the pages from Internet Archive (Wayback Machine) captures.
 
 | Site | Host | Original site | Official dates |
 | --- | --- | --- | --- |
-| `simsafari` | [simsafari.pilzbros.com](https://simsafari.pilzbros.com) | `maxis.com/games/simsafari/` | January 1998 to 2000 |
+| `simsafari` | [simsafari.pilzbros.com](https://simsafari.pilzbros.com) | `maxis.com/games/simsafari/`, with the copies on `simweb.maxis.com` and `ftp.maxis.com` | June 1997 to 2000 |
 
 Maxis developed SimSafari. Electronic Arts owns Maxis. Electronic Arts and Maxis do not host or endorse this archive.
 
@@ -12,7 +12,9 @@ Maxis developed SimSafari. Electronic Arts owns Maxis. Electronic Arts and Maxis
 
 - The Internet Archive kept only a small part of the old pages. Most of the recovered content is text. Most images are lost.
 - Each page shows its latest real capture from the official dates. Redirect and error captures are not real pages.
-- The PAGE HISTORY bar below the archive notice gives each distinct older capture of a page.
+- The PAGE HISTORY bar below the archive notice gives each distinct older capture of a page. The home page has 5 versions, from June 1997 to April 2000. Two of these versions are from the Maxis mirror hosts `ftp.maxis.com` and `simweb.maxis.com`.
+- The 2000 home page had a Flash menu. The Internet Archive did not keep it. Use the **ALL PAGES** button in the archive notice to open each recovered page.
+- The Jungle Jargon game was a Java applet. The Internet Archive did not keep it.
 - The pages keep their original addresses, for example `/games/simsafari/screens.html`. The home page `/` sends the visitor to `/games/simsafari/`.
 - An image that the Internet Archive did not keep shows as a plain box with its alt text. [MISSING.md](sites/simsafari/MISSING.md) lists each lost image and page.
 - The domain `simsafari.com` was only a parked domain. This archive does not use it.
@@ -21,11 +23,13 @@ Maxis developed SimSafari. Electronic Arts owns Maxis. Electronic Arts and Maxis
 
 ```
 .commit-identity         the allowed commit author
+social-preview.png       repo picture and share image (1280 x 640), from the leopard and jeep art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
   simsafari/
     site.toml            settings of the site
     layouts/             home page redirect and 404 page
+    static/social-preview.png  share image for search engines and social sites
     static/              recovered files, at their original paths
     captures/            each distinct capture of each text page, unchanged
     versions.json        the version list of each page

@@ -1,0 +1,68 @@
+{
+ "generator": "WaybackSiteKit place",
+ "note": "Files in static/ that the place tool wrote: original address, capture time and SHA-256. 'queries' maps a page and its query string to a file. 'history_files' maps the files of old versions.",
+ "files": {
+  "/games/simsafari/leopard.jpg": {
+   "original": "http://www.maxis.com:80/games/simsafari/leopard.jpg",
+   "ts": "20000429000036",
+   "sha256": "2e99f363ce6a250a7993df91fb81e57aa92707c2f1b6520475d939ec95001838",
+   "wayback": "https://web.archive.org/web/20000429000036id_/http://www.maxis.com:80/games/simsafari/leopard.jpg"
+  },
+  "/images/buy.gif": {
+   "original": "http://www.maxis.com:80/images/buy.gif",
+   "ts": "20000928123305",
+   "sha256": "932517d4eddd9232ae884a27d5fa33752650e832612b79bbfed6fed72bd8f1c1",
+   "wayback": "https://web.archive.org/web/20000928123305id_/http://www.maxis.com:80/images/buy.gif"
+  },
+  "/images/demo.gif": {
+   "original": "http://www.maxis.com:80/images/demo.gif",
+   "ts": "20000729151436",
+   "sha256": "bdc88b8ff54a956124f59719e60edeb66d71dc0716d678ade4d6ceb01b736dbc",
+   "wayback": "https://web.archive.org/web/20000729151436id_/http://www.maxis.com:80/images/demo.gif"
+  },
+  "/images/jeep.gif": {
+   "original": "http://www.maxis.com:80/images/jeep.gif",
+   "ts": "20000430015853",
+   "sha256": "575ba38654d9ba153a6e20fdb6f97a4de504418c2eeb4c803805b39337a13706",
+   "wayback": "https://web.archive.org/web/20000430015853id_/http://www.maxis.com:80/images/jeep.gif"
+  },
+  "/images/key.gif": {
+   "original": "http://www.maxis.com:80/images/key.gif",
+   "ts": "20000928125658",
+   "sha256": "2e4b07b74be6f434275cd0937cc844df1f586ea664fbdfed4a78261c2056f055",
+   "wayback": "https://web.archive.org/web/20000928125658id_/http://www.maxis.com:80/images/key.gif"
+  },
+  "/images/safari.gif": {
+   "original": "http://www.maxis.com:80/images/safari.gif",
+   "ts": "20000809052808",
+   "sha256": "34a849d8b78beb13544d2e9afe3fa1b2b4c61700638fa337da5184a7854abae7",
+   "wayback": "https://web.archive.org/web/20000809052808id_/http://www.maxis.com:80/images/safari.gif"
+  },
+  "/images/screen.gif": {
+   "original": "http://www.maxis.com:80/images/screen.gif",
+   "ts": "20000809052809",
+   "sha256": "838d87114f14f3b0e3e3aced6e95b5982e067fc5eda50e02edb2e99291143ee8",
+   "wayback": "https://web.archive.org/web/20000809052809id_/http://www.maxis.com:80/images/screen.gif"
+  },
+  "/images/sr.gif": {
+   "original": "http://www.maxis.com:80/images/sr.gif",
+   "ts": "20000928194908",
+   "sha256": "4a7f61792eb01675215498540a847fe503ef66d641b15dbfe7082d229560fb94",
+   "wayback": "https://web.archive.org/web/20000928194908id_/http://www.maxis.com:80/images/sr.gif"
+  },
+  "/images/top2.gif": {
+   "original": "http://www.maxis.com:80/images/top2.gif",
+   "ts": "20000610030707",
+   "sha256": "4a4d22c3089279acb64fb9bc962d69c3468f6e8407226dc60c85d750fc8ec613",
+   "wayback": "https://web.archive.org/web/20000610030707id_/http://www.maxis.com:80/images/top2.gif"
+  },
+  "/images/vid.gif": {
+   "original": "http://www.maxis.com:80/images/vid.gif",
+   "ts": "20000901120448",
+   "sha256": "7f6bf7249c6968820a4f34d7c7bb5ff82086abbd6e4e2d78e52a4308475ab774",
+   "wayback": "https://web.archive.org/web/20000901120448id_/http://www.maxis.com:80/images/vid.gif"
+  }
+ },
+ "queries": {},
+ "history_files": {}
+}

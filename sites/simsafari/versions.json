@@ -1,1 +1,397 @@
-{"generator": "WaybackSiteKit new_site", "pages": []}
+{
+ "generator": "WaybackSiteKit make_versions",
+ "note": "For each page: every distinct real capture, oldest first. The last one is the page. The build makes the PAGE HISTORY bar from this file.",
+ "pages": [
+  {
+   "page": "/games/simsafari/",
+   "slug": "games-simsafari",
+   "urls": [
+    "/games/simsafari/",
+    "/games/simsafari/index.html"
+   ],
+   "captures": 10,
+   "versions": [
+    {
+     "ts": "19970620064952",
+     "rel": "history/games-simsafari/19970620064952.html",
+     "url": "/games/simsafari/",
+     "original": "http://ftp.maxis.com:80/games/simsafari/",
+     "wayback": "https://web.archive.org/web/19970620064952id_/http://ftp.maxis.com:80/games/simsafari/",
+     "capture": "19970620064952/ftp.maxis.com/games/simsafari/index.html",
+     "sha256": "b8af8160f42c8e93f41670aa51b53779c23d54258d362d53f523964b3b9f0f85",
+     "text_changed": true
+    },
+    {
+     "ts": "19980113205912",
+     "rel": "history/games-simsafari/19980113205912.html",
+     "url": "/games/simsafari/",
+     "original": "http://www.maxis.com:80/games/simsafari/",
+     "wayback": "https://web.archive.org/web/19980113205912id_/http://www.maxis.com:80/games/simsafari/",
+     "capture": "19980113205912/www.maxis.com/games/simsafari/index.html",
+     "sha256": "8dd3d50474d61056a864335bb6cde309e111dba69017944f75fde32c98d50771",
+     "text_changed": true
+    },
+    {
+     "ts": "19980214154919",
+     "rel": "history/games-simsafari/19980214154919.html",
+     "url": "/games/simsafari/",
+     "original": "http://simweb.maxis.com:80/games/simsafari/",
+     "wayback": "https://web.archive.org/web/19980214154919id_/http://simweb.maxis.com:80/games/simsafari/",
+     "capture": "19980214154919/simweb.maxis.com/games/simsafari/index.html",
+     "sha256": "1fedea6045c3fe38cef85082e6aaea7010ea5aac66352de199526e93f7f66d51",
+     "text_changed": true
+    },
+    {
+     "ts": "19981205042036",
+     "rel": "history/games-simsafari/19981205042036.html",
+     "url": "/games/simsafari/",
+     "original": "http://www.maxis.com:80/games/simsafari/",
+     "wayback": "https://web.archive.org/web/19981205042036id_/http://www.maxis.com:80/games/simsafari/",
+     "capture": "19981205042036/www.maxis.com/games/simsafari/index.html",
+     "sha256": "ba1de6772a4aebc4ae5f0d9dfbbbbecd0a28371df3ab97f773858c3cf1a0ef28",
+     "text_changed": true
+    },
+    {
+     "ts": "20000407121534",
+     "rel": "history/games-simsafari/20000407121534.html",
+     "url": "/games/simsafari/index.html",
+     "original": "http://www.maxis.com:80/games/simsafari/index.html",
+     "wayback": "https://web.archive.org/web/20000407121534id_/http://www.maxis.com:80/games/simsafari/index.html",
+     "capture": "20000407121534/www.maxis.com/games/simsafari/index.html",
+     "sha256": "2818722f7989b0aec1693364044f63c678e0901cbd748fd10e0a90d386eb0be1",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/activities/index.html",
+   "slug": "games-simsafari-activities-index_html",
+   "urls": [
+    "/games/simsafari/activities/index.html"
+   ],
+   "captures": 12,
+   "versions": [
+    {
+     "ts": "19990203170640",
+     "rel": "history/games-simsafari-activities-index_html/19990203170640.html",
+     "url": "/games/simsafari/activities/index.html",
+     "original": "http://www.maxis.com:80/games/simsafari/activities/index.html",
+     "wayback": "https://web.archive.org/web/19990203170640id_/http://www.maxis.com:80/games/simsafari/activities/index.html",
+     "capture": "19990203170640/www.maxis.com/games/simsafari/activities/index.html",
+     "sha256": "275757283f9ec769700ae34e3d3c479981bb36f63d91cc0c50bf5a4810471e63",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009064442",
+     "rel": "history/games-simsafari-activities-index_html/19991009064442.html",
+     "url": "/games/simsafari/activities/index.html",
+     "original": "http://www.maxis.com:80/games/simsafari/activities/index.html",
+     "wayback": "https://web.archive.org/web/19991009064442id_/http://www.maxis.com:80/games/simsafari/activities/index.html",
+     "capture": "19991009064442/www.maxis.com/games/simsafari/activities/index.html",
+     "sha256": "e667a2e12bfc83c067e4c60eee1f52d3463a5dca79fb127018f34278429cd865",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/demo.html",
+   "slug": "games-simsafari-demo_html",
+   "urls": [
+    "/games/simsafari/demo.html"
+   ],
+   "captures": 8,
+   "versions": [
+    {
+     "ts": "19990203182016",
+     "rel": "history/games-simsafari-demo_html/19990203182016.html",
+     "url": "/games/simsafari/demo.html",
+     "original": "http://www.maxis.com:80/games/simsafari/demo.html",
+     "wayback": "https://web.archive.org/web/19990203182016id_/http://www.maxis.com:80/games/simsafari/demo.html",
+     "capture": "19990203182016/www.maxis.com/games/simsafari/demo.html",
+     "sha256": "a53b9415749907590fd8fa36d81c59e46389b213c4674c7353416e75df1c5bab",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009082747",
+     "rel": "history/games-simsafari-demo_html/19991009082747.html",
+     "url": "/games/simsafari/demo.html",
+     "original": "http://www.maxis.com:80/games/simsafari/demo.html",
+     "wayback": "https://web.archive.org/web/19991009082747id_/http://www.maxis.com:80/games/simsafari/demo.html",
+     "capture": "19991009082747/www.maxis.com/games/simsafari/demo.html",
+     "sha256": "d8dc9d9021664774e7df002afe569ac4600699aaccdbdbb0c0fa8094ae42cef7",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/frame.html",
+   "slug": "games-simsafari-frame_html",
+   "urls": [
+    "/games/simsafari/frame.html"
+   ],
+   "captures": 8,
+   "versions": [
+    {
+     "ts": "19981205114916",
+     "rel": "history/games-simsafari-frame_html/19981205114916.html",
+     "url": "/games/simsafari/frame.html",
+     "original": "http://www.maxis.com:80/games/simsafari/frame.html",
+     "wayback": "https://web.archive.org/web/19981205114916id_/http://www.maxis.com:80/games/simsafari/frame.html",
+     "capture": "19981205114916/www.maxis.com/games/simsafari/frame.html",
+     "sha256": "eb1e8076c5a8cd45dd1592009434d20cd2f7667464b43fe374d039e9f253a620",
+     "text_changed": true
+    },
+    {
+     "ts": "20000414145225",
+     "rel": "history/games-simsafari-frame_html/20000414145225.html",
+     "url": "/games/simsafari/frame.html",
+     "original": "http://www.maxis.com:80/games/simsafari/frame.html",
+     "wayback": "https://web.archive.org/web/20000414145225id_/http://www.maxis.com:80/games/simsafari/frame.html",
+     "capture": "20000414145225/www.maxis.com/games/simsafari/frame.html",
+     "sha256": "2b49c94e78d4905be2452e735310689840718aa876ee1fdfed04380192100be8",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/indexss.html",
+   "slug": "games-simsafari-indexss_html",
+   "urls": [
+    "/games/simsafari/indexss.html"
+   ],
+   "captures": 4,
+   "versions": [
+    {
+     "ts": "20000304173709",
+     "rel": "history/games-simsafari-indexss_html/20000304173709.html",
+     "url": "/games/simsafari/indexss.html",
+     "original": "http://www.maxis.com:80/games/simsafari/indexss.html",
+     "wayback": "https://web.archive.org/web/20000304173709id_/http://www.maxis.com:80/games/simsafari/indexss.html",
+     "capture": "20000304173709/www.maxis.com/games/simsafari/indexss.html",
+     "sha256": "fd123998393f44267c58f958d38129f90be91e4d9084cfcf29f39e7325bc8f06",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/junglejargon/index.html",
+   "slug": "games-simsafari-junglejargon-index_html",
+   "urls": [
+    "/games/simsafari/junglejargon/index.html"
+   ],
+   "captures": 7,
+   "versions": [
+    {
+     "ts": "19990502003402",
+     "rel": "history/games-simsafari-junglejargon-index_html/19990502003402.html",
+     "url": "/games/simsafari/junglejargon/index.html",
+     "original": "http://www.maxis.com:80/games/simsafari/junglejargon/index.html",
+     "wayback": "https://web.archive.org/web/19990502003402id_/http://www.maxis.com:80/games/simsafari/junglejargon/index.html",
+     "capture": "19990502003402/www.maxis.com/games/simsafari/junglejargon/index.html",
+     "sha256": "3523bba35e2bec0732c1d23e414f1ef630c81711aae04ad3796d2250da4299c6",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009092736",
+     "rel": "history/games-simsafari-junglejargon-index_html/19991009092736.html",
+     "url": "/games/simsafari/junglejargon/index.html",
+     "original": "http://www.maxis.com:80/games/simsafari/junglejargon/index.html",
+     "wayback": "https://web.archive.org/web/19991009092736id_/http://www.maxis.com:80/games/simsafari/junglejargon/index.html",
+     "capture": "19991009092736/www.maxis.com/games/simsafari/junglejargon/index.html",
+     "sha256": "1d99c2e2261dd6ad4e5e25587a24b026ba1784b6459f0f0dd6f770bbacc27ab3",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/screen2.html",
+   "slug": "games-simsafari-screen2_html",
+   "urls": [
+    "/games/simsafari/screen2.html"
+   ],
+   "captures": 8,
+   "versions": [
+    {
+     "ts": "19981206022650",
+     "rel": "history/games-simsafari-screen2_html/19981206022650.html",
+     "url": "/games/simsafari/screen2.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen2.html",
+     "wayback": "https://web.archive.org/web/19981206022650id_/http://www.maxis.com:80/games/simsafari/screen2.html",
+     "capture": "19981206022650/www.maxis.com/games/simsafari/screen2.html",
+     "sha256": "27f32ddb6c51088d1045d64c1f50593a867e2d504ed9a25ece362465cb73473d",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009095503",
+     "rel": "history/games-simsafari-screen2_html/19991009095503.html",
+     "url": "/games/simsafari/screen2.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen2.html",
+     "wayback": "https://web.archive.org/web/19991009095503id_/http://www.maxis.com:80/games/simsafari/screen2.html",
+     "capture": "19991009095503/www.maxis.com/games/simsafari/screen2.html",
+     "sha256": "401536e9e1f8285ea205192fb81406d0fe923afa0dff687ae17bd7c7138b4dc2",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/screen3.html",
+   "slug": "games-simsafari-screen3_html",
+   "urls": [
+    "/games/simsafari/screen3.html"
+   ],
+   "captures": 8,
+   "versions": [
+    {
+     "ts": "19981206221944",
+     "rel": "history/games-simsafari-screen3_html/19981206221944.html",
+     "url": "/games/simsafari/screen3.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen3.html",
+     "wayback": "https://web.archive.org/web/19981206221944id_/http://www.maxis.com:80/games/simsafari/screen3.html",
+     "capture": "19981206221944/www.maxis.com/games/simsafari/screen3.html",
+     "sha256": "ee8a2a6d15e79edd65dabc3cb1fcb83e5841181d41aa875e2b19b2a06b34c6bb",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009114157",
+     "rel": "history/games-simsafari-screen3_html/19991009114157.html",
+     "url": "/games/simsafari/screen3.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen3.html",
+     "wayback": "https://web.archive.org/web/19991009114157id_/http://www.maxis.com:80/games/simsafari/screen3.html",
+     "capture": "19991009114157/www.maxis.com/games/simsafari/screen3.html",
+     "sha256": "489bf5c50ea4d040149676ef0f4a2f39cbee66460946256acc7f13f726588d27",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/screen4.html",
+   "slug": "games-simsafari-screen4_html",
+   "urls": [
+    "/games/simsafari/screen4.html"
+   ],
+   "captures": 9,
+   "versions": [
+    {
+     "ts": "19981205184716",
+     "rel": "history/games-simsafari-screen4_html/19981205184716.html",
+     "url": "/games/simsafari/screen4.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen4.html",
+     "wayback": "https://web.archive.org/web/19981205184716id_/http://www.maxis.com:80/games/simsafari/screen4.html",
+     "capture": "19981205184716/www.maxis.com/games/simsafari/screen4.html",
+     "sha256": "0df2f289f442f366a40817c065b54f59f2241da9ba6caa42511f1f022d963d32",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009125524",
+     "rel": "history/games-simsafari-screen4_html/19991009125524.html",
+     "url": "/games/simsafari/screen4.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screen4.html",
+     "wayback": "https://web.archive.org/web/19991009125524id_/http://www.maxis.com:80/games/simsafari/screen4.html",
+     "capture": "19991009125524/www.maxis.com/games/simsafari/screen4.html",
+     "sha256": "2180945b9ad5068fbea79a4813ed0f0625a209c5f99f6a6c135ea6754510d477",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/screens.html",
+   "slug": "games-simsafari-screens_html",
+   "urls": [
+    "/games/simsafari/screens.html"
+   ],
+   "captures": 11,
+   "versions": [
+    {
+     "ts": "19981206040253",
+     "rel": "history/games-simsafari-screens_html/19981206040253.html",
+     "url": "/games/simsafari/screens.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screens.html",
+     "wayback": "https://web.archive.org/web/19981206040253id_/http://www.maxis.com:80/games/simsafari/screens.html",
+     "capture": "19981206040253/www.maxis.com/games/simsafari/screens.html",
+     "sha256": "d4a2bc1703eee90dd3343a04a99146ec3947741d5b22065e0bc7a4bf116307c3",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009135013",
+     "rel": "history/games-simsafari-screens_html/19991009135013.html",
+     "url": "/games/simsafari/screens.html",
+     "original": "http://www.maxis.com:80/games/simsafari/screens.html",
+     "wayback": "https://web.archive.org/web/19991009135013id_/http://www.maxis.com:80/games/simsafari/screens.html",
+     "capture": "19991009135013/www.maxis.com/games/simsafari/screens.html",
+     "sha256": "ca9b3c9178cde78f3dad5e0fde01354e4740d6b391b765d950cfda6866107140",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/teachers_guide.html",
+   "slug": "games-simsafari-teachers_guide_html",
+   "urls": [
+    "/games/simsafari/teachers_guide.html"
+   ],
+   "captures": 6,
+   "versions": [
+    {
+     "ts": "19990208213823",
+     "rel": "history/games-simsafari-teachers_guide_html/19990208213823.html",
+     "url": "/games/simsafari/teachers_guide.html",
+     "original": "http://www.maxis.com:80/games/simsafari/teachers_guide.html",
+     "wayback": "https://web.archive.org/web/19990208213823id_/http://www.maxis.com:80/games/simsafari/teachers_guide.html",
+     "capture": "19990208213823/www.maxis.com/games/simsafari/teachers_guide.html",
+     "sha256": "9da2c2801379e98436948dfa561fa39f967fa8fe7b0ddf8b6a0e6178632e9178",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009151300",
+     "rel": "history/games-simsafari-teachers_guide_html/19991009151300.html",
+     "url": "/games/simsafari/teachers_guide.html",
+     "original": "http://www.maxis.com:80/games/simsafari/teachers_guide.html",
+     "wayback": "https://web.archive.org/web/19991009151300id_/http://www.maxis.com:80/games/simsafari/teachers_guide.html",
+     "capture": "19991009151300/www.maxis.com/games/simsafari/teachers_guide.html",
+     "sha256": "1660364adba0a7227bf520cc38197f65c8586872e9b9685f9e5456aa620f97fc",
+     "text_changed": false
+    }
+   ]
+  },
+  {
+   "page": "/games/simsafari/videos.html",
+   "slug": "games-simsafari-videos_html",
+   "urls": [
+    "/games/simsafari/videos.html"
+   ],
+   "captures": 10,
+   "versions": [
+    {
+     "ts": "19980113210927",
+     "rel": "history/games-simsafari-videos_html/19980113210927.html",
+     "url": "/games/simsafari/videos.html",
+     "original": "http://www.maxis.com:80/games/simsafari/videos.html",
+     "wayback": "https://web.archive.org/web/19980113210927id_/http://www.maxis.com:80/games/simsafari/videos.html",
+     "capture": "19980113210927/www.maxis.com/games/simsafari/videos.html",
+     "sha256": "41ca92fd0d16b38429f41ec84af9e4a4d62b6bfac0b3f8bbfa9bcb227f00d183",
+     "text_changed": true
+    },
+    {
+     "ts": "19990208230840",
+     "rel": "history/games-simsafari-videos_html/19990208230840.html",
+     "url": "/games/simsafari/videos.html",
+     "original": "http://www.maxis.com:80/games/simsafari/videos.html",
+     "wayback": "https://web.archive.org/web/19990208230840id_/http://www.maxis.com:80/games/simsafari/videos.html",
+     "capture": "19990208230840/www.maxis.com/games/simsafari/videos.html",
+     "sha256": "20b69b931612042972527f844fad0614c474aa8f6c18a84ec7225c4249700d9e",
+     "text_changed": true
+    },
+    {
+     "ts": "19991009155702",
+     "rel": "history/games-simsafari-videos_html/19991009155702.html",
+     "url": "/games/simsafari/videos.html",
+     "original": "http://www.maxis.com:80/games/simsafari/videos.html",
+     "wayback": "https://web.archive.org/web/19991009155702id_/http://www.maxis.com:80/games/simsafari/videos.html",
+     "capture": "19991009155702/www.maxis.com/games/simsafari/videos.html",
+     "sha256": "1664a009b348ab83dcb4e410adf062a17bc8c250d1de9af8706e8eeceaf59b07",
+     "text_changed": false
+    }
+   ]
+  }
+ ]
+}

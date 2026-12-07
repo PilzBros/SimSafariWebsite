@@ -7,7 +7,8 @@ id = "simsafari"
 name = "SimSafari Archive"               # site name for search engines
 game = "SimSafari"                       # game name in the banner and the JSON-LD
 host = "simsafari.pilzbros.com"                       # our host
-original_hosts = ["maxis.com"]                   # for example ["simcity.com"]; first one is the main one
+original_hosts = ["maxis.com", "simweb.maxis.com", "ftp.maxis.com"]   # first one is the main one
+moved_hosts = ["simweb.maxis.com", "ftp.maxis.com"]   # Maxis mirror hosts with copies of the same pages
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
@@ -17,7 +18,7 @@ origin = "http://www.maxis.com"                           # for Wayback links, f
 [official]
 # The time when the site was official. Captures outside these dates are not
 # used as page versions (for example parked or spam pages after the domain lapsed).
-start = "1998-01-01"
+start = "1997-06-01"                  # the June 1997 copy on ftp.maxis.com is the first official page
 end = "2000-12-31"
 
 [paths]
@@ -34,36 +35,39 @@ wayback = "https://web.archive.org/web/1999/http://www.maxis.com/games/simsafari
 [theme]
 # Colours, font and width of the banner and the PAGE HISTORY bar.
 # Take them from the old site.
-header_bg = "#333333"
+header_bg = "#003366"
 header_fg = "#FFFFFF"
-body_bg = "#FFFFF0"
-body_fg = "#000000"
-link = "#003399"
-accent = "#AA0000"                    # older-version state and year titles
-old_bg = "#FFF1C9"                    # background of the bar on an older version
+body_bg = "#000000"
+body_fg = "#99CCFF"
+link = "#FF5555"
+accent = "#CC0033"
+old_bg = "#2A0A0A"
 font = "Arial,Helvetica,sans-serif"
 font_size = "8pt"
 width = "764px"
+old_fg = "#FFFFFF"   # text of the OLDER VERSION label
+strong = "#FFFFFF"   # bold text in the PAGE HISTORY bar
+muted = "#AABBCC"   # grey notes in the versions menu
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
-era = "1998 to 2000"                              # for example "1999 to 2003"
+era = "1997 to 2000"                              # for example "1999 to 2003"
 text = ""                             # full text in HTML; empty = the kit text
 
 [seo]
 site_name = ""                        # default: [site] name
 title_suffix = " | SimSafari Archive"
-image = ""                            # share image, for example "/images/share.png"
-home_description = ""
+image = "/social-preview.png"          # share image: the leopard and jeep art of the old pages
+home_description = "The SimSafari pages of the Maxis website from 1997 to 2000, recovered from the Internet Archive. In SimSafari, you make and manage an African wildlife park."
 default_description = ""
 noindex = ["404.html"]
 
 [seo.game]
 name = "SimSafari"
-platform = "PC"
-date_published = ""
-developer = ""
-publisher = ""
+platform = "Windows, Macintosh"
+date_published = "1998"
+developer = "Maxis"
+publisher = "Maxis"
 
 # [[seo.descriptions]]                # first match gives the description
 # prefix = "news/"
@@ -87,8 +91,9 @@ index_to_dir = "if-page"              # "always": dir/index.html and dir/default
 [placeholders]
 enabled = true                        # true: a box with the alt text for each image that was not archived
 fill = ""                             # default: [theme] body_bg
-border = ""                           # default: [theme] accent
+border = "#0066CC"   # the text colour of the old pages
 text = ""                             # default: [theme] body_fg
+flash = true   # also a box for each Flash movie (.swf) that was not archived
 
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
@@ -100,11 +105,11 @@ wayback_hosts = []                    # links to files on these hosts go to thei
 enabled = true
 
 [contents]
-enabled = false                       # true: make a page with a link to each recovered page
+enabled = true   # the menu of the 2000 home page is a lost Flash movie
 path = "/contents/"
 banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
 sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
-labels = {}                           # names for pages with an unclear old title
+labels = { "/games/simsafari/" = "SimSafari home page", "/games/simsafari/frame.html" = "Home page in the Maxis frame set", "/games/simsafari/indexss.html" = "Home page in the Maxis frame set (2000)", "/games/simsafari/screens.html" = "Screen shots", "/games/simsafari/screen2.html" = "Screen shot 2", "/games/simsafari/screen3.html" = "Screen shot 3", "/games/simsafari/screen4.html" = "Screen shot 4", "/games/simsafari/videos.html" = "Videos", "/games/simsafari/demo.html" = "Demo", "/games/simsafari/activities/index.html" = "Activities", "/games/simsafari/junglejargon/index.html" = "Jungle Jargon", "/games/simsafari/teachers_guide.html" = "Teacher's guide" }
 
 [checks]
 max_files = 19000

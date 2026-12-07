@@ -1,3 +1,26 @@
 # Links that the link check accepts as known gaps. Each line is a URL
 # substring, or "SOURCE_PREFIX -> URL_SUBSTRING". Add only real, checked
 # losses, and write the reason for each one in MISSING.md.
+
+# gaps:start (the gaps tool writes this block; do not edit it)
+path: games/simsafari/Plains%7E1.avi
+path: games/simsafari/camp.jpg
+path: games/simsafari/cheetah.jpg
+path: games/simsafari/elephant.jpg
+path: games/simsafari/giraffe.avi
+path: games/simsafari/hippo.jpg
+path: games/simsafari/leopard.avi
+path: games/simsafari/meerkat.avi
+path: games/simsafari/park.jpg
+path: games/simsafari/plover2.jpg
+path: games/simsafari/safaridr.jpg
+path: games/simsafari/safaritg.pdf
+path: games/simsafari/safariwe.jpg
+path: games/simsafari/screen1.gif
+path: games/simsafari/screen2.gif
+path: games/simsafari/screen3.gif
+path: games/simsafari/screen4.gif
+path: games/simsafari/screen5.gif
+path: games/simsafari/screen6.gif
+path: games/simsafari/zebra.avi
+# gaps:end
