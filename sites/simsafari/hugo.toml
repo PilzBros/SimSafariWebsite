@@ -1,0 +1,5 @@
+# Hugo settings. The kit build sets baseURL from site.toml.
+baseURL = "https://simsafari.pilzbros.com/"
+languageCode = "en-us"
+title = "SimSafari Archive"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
