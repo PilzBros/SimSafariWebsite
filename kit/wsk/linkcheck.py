@@ -51,6 +51,18 @@ ASSET_SUFFIXES = {
 }
 # "FSCommand:" is not a file: Flash pages list the commands that the movie
 # sends to the page ("FSCommand:openWindow") as links.
+def browser_url(url):
+    """The address as the browser reads it: the URL parser removes each tab and
+    newline (an old page can have an href with a missing quote over lines)."""
+    return re.sub(r"[\t\n\r]", "", url)
+
+
+def is_top(frag):
+    """True for "#top": with no element of that name, the browser goes to the
+    top of the page (HTML standard, "find a potential indicated element")."""
+    return frag.lower() == "top"
+
+
 INERT_PREFIXES = ("mailto:", "tel:", "javascript:", "data:", "fscommand:", "#")
 
 
@@ -231,12 +243,13 @@ def main():
 
     for rel in pages:
         for url in page_refs.get(rel, []):
+            url = browser_url(url)
             n_links += 1
             if is_inert(url):
                 # A bare "#name" fragment on the same page still must resolve.
                 if url.startswith("#") and len(url) > 1:
                     frag = url[1:]
-                    if frag in anchors.get(rel, set()):
+                    if frag in anchors.get(rel, set()) or is_top(frag):
                         n_anchor_ok += 1
                     elif "%s#%s" % (rel, frag) in known_anchors:
                         known_missing.append((rel, url))
@@ -271,7 +284,7 @@ def main():
             # anchor applies, so its anchors cannot be checked statically.
             if frag and target_rel and target_rel.endswith(PAGE_EXT) \
                     and target_rel not in shim_pages:
-                if frag in anchors.get(target_rel, set()):
+                if frag in anchors.get(target_rel, set()) or is_top(frag):
                     n_anchor_ok += 1
                 elif "%s#%s" % (target_rel, frag) in known_anchors:
                     known_missing.append((rel, url))

@@ -13,7 +13,7 @@ Maxis developed SimSafari. Electronic Arts owns Maxis. Electronic Arts and Maxis
 - The Internet Archive kept only a small part of the old pages. Most of the recovered content is text. Most images are lost.
 - Each page shows its latest real capture from the official dates. Redirect and error captures are not real pages.
 - The PAGE HISTORY bar below the archive notice gives each distinct older capture of a page. The home page has 5 versions, from June 1997 to April 2000. Two of these versions are from the Maxis mirror hosts `ftp.maxis.com` and `simweb.maxis.com`.
-- The 2000 home page had a Flash menu. The Internet Archive did not keep it. Use the **ALL PAGES** button in the archive notice to open each recovered page.
+- The 2000 home page had a Flash menu. The Internet Archive did not keep it. In its place, the page shows a menu that we made, with the label MENU (NOT ORIGINAL). The **ALL PAGES** button in the archive notice also opens a list of each recovered page.
 - The Jungle Jargon game was a Java applet. The Internet Archive did not keep it.
 - The pages keep their original addresses, for example `/games/simsafari/screens.html`. The home page `/` sends the visitor to `/games/simsafari/`.
 - An image that the Internet Archive did not keep shows as a plain box with its alt text. [MISSING.md](sites/simsafari/MISSING.md) lists each lost image and page.

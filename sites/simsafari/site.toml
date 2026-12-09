@@ -95,6 +95,12 @@ border = "#0066CC"   # the text colour of the old pages
 text = ""                             # default: [theme] body_fg
 flash = true   # also a box for each Flash movie (.swf) that was not archived
 
+
+[placeholders.menus]
+# The 2000 home page had a Flash menu that was not archived. These are the 5
+# addresses that the page lists for the Flash movie and for its image map.
+"safarifinal2.swf" = [["Description", "/games/simsafari/#desc"], ["Screens", "/games/simsafari/screens.html"], ["Videos", "/games/simsafari/videos.html"], ["Activities", "/games/simsafari/activities/index.html"], ["Demo", "/games/simsafari/demo.html"], ["All pages", "/contents/"]]
+
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
 

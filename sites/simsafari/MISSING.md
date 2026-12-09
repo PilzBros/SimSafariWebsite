@@ -6,7 +6,7 @@ The Internet Archive kept only a small part of the SimSafari pages. It kept the 
 
 | Content | Reason |
 | --- | --- |
-| Flash menu of the 2000 home page (`/games/simsafari/safarifinal2.swf`) | The Internet Archive has only one redirect capture from 2011. The page shows a box in its place. Use the ALL PAGES button to open the pages that the menu opened. |
+| Flash menu of the 2000 home page (`/games/simsafari/safarifinal2.swf`) | The Internet Archive has only one redirect capture from 2011. In its place, the page shows a menu that we made, with the label MENU (NOT ORIGINAL). The menu has the 5 addresses that the page lists for the Flash movie and its image map, and a link to the list of all pages. |
 | Jungle Jargon game (`/games/simsafari/junglejargon/JungleJargon_new.class`) | The Internet Archive did not capture the Java applet. Also, browsers today do not run Java applets. The page asks for a name, then stays empty. |
 | Title, background and animal images of the 1997 and 1998 home pages (`title.gif`, `background.gif`, `boy.gif`, `cheetah.jpg` and the small `*low.gif` and `*th.jpg` pictures) | The Internet Archive has no capture, or only redirect or error captures, of these images. The pages show a box with the alt text. |
 | Screen shot images (`screen1.jpg` to `screen4.jpg`, `screen1.gif` to `screen6.gif`) | The Internet Archive has only error captures (403) or redirect captures. The screen shot pages show a box in place of each picture. |
