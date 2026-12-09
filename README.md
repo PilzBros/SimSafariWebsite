@@ -89,7 +89,7 @@ Install the commit hook one time in each clone:
 bash kit/install_hooks.sh
 ```
 
-The hook refuses a commit with the wrong author, a `Co-Authored-By` line, a task tracker issue name or the name of an AI tool.
+The hook refuses a commit message with a `Co-Authored-By` line, a task tracker issue name or the name of an AI tool.
 
 ## Rights
 
