@@ -22,7 +22,6 @@ Maxis developed SimSafari. Electronic Arts owns Maxis. Electronic Arts and Maxis
 ## Repo layout
 
 ```
-.commit-identity         the allowed commit author
 social-preview.png       repo picture and share image (1280 x 640), from the leopard and jeep art
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
