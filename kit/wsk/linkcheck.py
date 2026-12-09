@@ -133,7 +133,14 @@ def resolve_internal(public_root, src_rel, url):
     """
     path = url.split("?", 1)[0].split("#", 1)[0]
     if not path:
-        return None, None
+        if not url.startswith("?"):
+            return None, None
+        # "?sort=title" is the same page with a query string. The static host
+        # sends the page and does not look at the query. A <base> folder
+        # (src_rel "dir/_") gives the index page of that folder.
+        page = src_rel[:-1] + "index.html" if src_rel == "_" or src_rel.endswith("/_") else src_rel
+        fs = os.path.join(public_root, page.replace("/", os.sep))
+        return (fs, page) if os.path.isfile(fs) else (None, page)
     if path.startswith("/"):
         rel = path.lstrip("/")
     else:
